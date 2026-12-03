@@ -1,0 +1,130 @@
+/* h1 {
+    color: #fff;
+} */
+
+
+
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 65px 7% 25px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.container {
+  max-width: 1400px;
+  margin: auto;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  padding-bottom: 55px;
+}
+
+.brand {
+  max-width: 350px;
+}
+
+.brand h2 {
+  font-size: clamp(28px, 4vw, 42px);
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.brand h2 span {
+  color: #a3e635;
+}
+
+.brand p {
+  color: #999;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.links {
+  display: flex;
+  gap: clamp(40px, 8vw, 120px);
+}
+
+.links div {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.links h3 {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.links a {
+  color: #999;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s ease;
+  width: fit-content;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.links a:hover {
+  color: #000000a9;
+  transform: translateX(4px);
+
+  background-color: #fff;
+  padding: 5px;
+  border-radius: 10px;
+}
+
+.topButton {
+  width: 45px;
+  height: 45px;
+  border: 1px solid #a3e635;
+  border-radius: 50%;
+  background: transparent;
+  color: #a3e635;
+  font-size: 24px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.topButton:hover {
+  background: #a3e635;
+  color: #111;
+  transform: translateY(-5px);
+}
+
+.bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 22px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  color: #777;
+  font-size: 12px;
+}
+
+@media (max-width: 650px) {
+  .footer {
+    padding: 45px 6% 20px;
+  }
+
+  .top {
+    flex-direction: column;
+    gap: 35px;
+  }
+
+  .links {
+    width: 100%;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .bottom {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

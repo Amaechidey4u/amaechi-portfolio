@@ -1,0 +1,167 @@
+.AboutMeSection {
+  display: flex;
+  background-color: #00000000;
+  margin: 150px 0 70px;
+  gap: 50px;
+  align-items: center;
+  justify-content: center;
+}
+.myIMG {
+  border-radius: 10px;
+  width: clamp(280px, 42vw, 900px);
+}
+.AboutMe {
+  color: #ffffffa8;
+  position: relative;
+  margin-left: 70px;
+  margin-bottom: 25px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+.AboutMe::before {
+  content: "";
+  left: -50px;
+  margin-bottom: 5px;
+  bottom: 0;
+  width: 40px;
+  height: 2px;
+  background-color: rgb(170, 153, 170);
+  position: absolute;
+}
+.passion {
+  color: #a9a;
+  margin-bottom: 25px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+.heroAboutMe {
+  color: #a9a;
+  font-size: 19px;
+  margin-bottom: 35px;
+  line-height: 1.5;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+.heroAboutMeSecond {
+  color: #a9a;
+  font-size: 18px;
+  margin-bottom: 35px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+.heroAboutMeThird {
+  color: #a9a;
+  font-size: 18px;
+  line-height: 1.5;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+
+.aboutHero {
+  width: 70%;
+  justify-self: center;
+}
+
+
+.gridTemplate {
+ margin-bottom: 50px;
+  gap: 50px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.gridTemplate article {
+  height: 200px;
+  border: 1px solid rgba(169, 169, 169, 0.201);
+  border-radius: 10px;
+  padding: 5px;
+  justify-items: center;
+}
+.IMGs {
+  height: 50px;
+}
+.teller {
+  color: #4fc66b;
+  margin-bottom: 10px;
+  background-color: darkslategray;
+  padding: 3px 10px;
+  width: 150px;
+  border-radius: 50px;
+}
+.tella {
+  color: #4fc66b;
+  margin-bottom: 10px;
+  background-color: darkslategray;
+  padding: 3px 10px;
+  width: 170px;
+  border-radius: 50px;
+}
+.describe {
+  color: #ffffffaa;
+  font-weight: 800;
+}
+.interact {
+  color: #ffffffaa;
+  font-size: 16px;
+  padding: 10px;
+  text-align: center;
+}
+.interactHolder {
+  align-content: center;
+}
+.initiative {
+  font-size: 20px;
+  color: #4fc66b;
+  margin-top: 5px;
+  background-color: darkslategray;
+  padding: 3px 10px;
+  width: 120px;
+  text-align: center;
+  border-radius: 50px;
+}
+
+
+@media(max-width:1024px) {
+  .AboutMeSection {
+    justify-items: center;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }.myIMG {
+    height: 550px;
+    width: 550px;
+  }
+}
+
+@media(max-width:768px) {
+  .rulerCon {
+    margin: 20px;
+    padding: 10px;
+  }.heroAboutMe {
+    line-height: 1.2;
+  }.heroAboutMeThird {
+    line-height: 1.2;
+  }
+}
+
+@media(max-width:483px) {
+  .myIMG {
+    height: 450px;
+    width: 390px;
+  }.gridTemplate {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+@media(max-width:320px) {
+  .myIMG {
+    height: 270px;
+    width: 250px;
+  }
+}

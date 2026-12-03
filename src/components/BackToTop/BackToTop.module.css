@@ -1,0 +1,66 @@
+/* .topArrow {
+    background-color: #e2603c;
+    height: 42px;
+} */
+
+
+.topArrow {
+    height: 50px;
+    padding: 10px;
+}
+.backToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #e25f3c;
+  color: #fff;
+
+  cursor: pointer;
+  z-index: 1000;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(15px);
+
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease,
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.backToTop:hover {
+  background: #c94c2d;
+  transform: translateY(-5px);
+}
+
+.backToTop:focus-visible {
+  outline: 3px solid #e25f3c;
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .backToTop {
+    width: 42px;
+    height: 42px;
+    bottom: 20px;
+    right: 20px;
+  }
+}
