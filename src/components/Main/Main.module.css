@@ -1003,5 +1003,7 @@
   }.academy {
     font-size: 20px;
     margin-bottom: 70px;
+  }.sectionTag {
+    font-size: 50px;
   }
 }
