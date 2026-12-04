@@ -767,7 +767,8 @@
     gap: 10px;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-  }.skillsSection h1 {
+  }
+  .skillsSection h1 {
     width: max-content;
   }
   .skillsParent {
@@ -883,7 +884,6 @@
   }
 }
 
-
 @media (max-width: 480px) {
   .content {
     font-size: 80px;
@@ -983,5 +983,25 @@
   .bloomLogoHolder {
     justify-self: center;
     margin-top: 30px;
+  }
+}
+
+@media (max-width: 320px) {
+  .content {
+    font-size: 50px;
+    margin-left: 8px;
+    margin-top: 75px;
+  }
+  .build {
+    display: none;
+  }
+  .rename {
+    font-size: 55px;
+    margin-bottom: 300px;
+  }.secondArticle {
+    width: 90%;
+  }.academy {
+    font-size: 20px;
+    margin-bottom: 70px;
   }
 }
