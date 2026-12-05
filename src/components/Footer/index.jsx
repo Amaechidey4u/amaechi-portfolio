@@ -8,7 +8,6 @@ const Footer = () => {
     { path: "/about", label: "About" },
     { path: "/skills", label: "Skills" },
     { path: "/contact", label: "Contacts" },
-    // { path: "/projects", label: "Projects" },
   ];
 
   const socials = [

@@ -62,19 +62,17 @@
     "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
 }
 
-
 .aboutHero {
   width: 70%;
   justify-self: center;
 }
 
-
 .gridTemplate {
- margin-bottom: 50px;
+  margin-bottom: 50px;
   gap: 50px;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
 }
 .gridTemplate article {
   height: 200px;
@@ -126,40 +124,43 @@
   border-radius: 50px;
 }
 
-
-@media(max-width:1024px) {
+@media (max-width: 1024px) {
   .AboutMeSection {
     justify-items: center;
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-  }.myIMG {
+  }
+  .myIMG {
     height: 550px;
     width: 550px;
   }
 }
 
-@media(max-width:768px) {
+@media (max-width: 768px) {
   .rulerCon {
     margin: 20px;
     padding: 10px;
-  }.heroAboutMe {
+  }
+  .heroAboutMe {
     line-height: 1.2;
-  }.heroAboutMeThird {
+  }
+  .heroAboutMeThird {
     line-height: 1.2;
   }
 }
 
-@media(max-width:483px) {
+@media (max-width: 483px) {
   .myIMG {
     height: 450px;
     width: 390px;
-  }.gridTemplate {
+  }
+  .gridTemplate {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
   }
 }
 
-@media(max-width:320px) {
+@media (max-width: 320px) {
   .myIMG {
     height: 270px;
     width: 250px;

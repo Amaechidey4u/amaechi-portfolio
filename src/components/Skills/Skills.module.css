@@ -233,7 +233,7 @@
   padding: 60px 0;
   color: #000;
   background-color: #000;
-  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
 }
 
 .journeyHeader {
@@ -332,7 +332,6 @@
 
 .timelineCard:hover {
   transform: translateY(-5px);
-  /* border-color: rgba(52, 255, 170, 0.45); */
   border-color: #ffffff76;
   box-shadow: 0 8px 25px rgba(52, 255, 170, 0.07);
 }
@@ -438,42 +437,53 @@
   }
 }
 
-@media(max-width:480px) {
+@media (max-width: 480px) {
   .skillsSection {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-  }.stack {
+  }
+  .stack {
     width: max-content;
     padding: 5px;
     border-radius: 4px;
-  }.flow {
+  }
+  .flow {
     width: max-content;
-  }.toolsContainer {
+  }
+  .toolsContainer {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-  }.workflow {
+  }
+  .workflow {
     height: max-content;
     padding: 3px;
   }
 }
 
-@media(max-width:320px) {
+@media (max-width: 320px) {
   .tech {
     font-size: 20px;
-  }.flow {
+  }
+  .flow {
     font-size: 14px;
-  }.toolsContainer h1 {
+  }
+  .toolsContainer h1 {
     font-size: 20px;
-  }.conceptContainer {
+  }
+  .conceptContainer {
     justify-self: center;
-  }.dev {
+  }
+  .dev {
     font-size: 15px;
-  }.conceptContainer li {
+  }
+  .conceptContainer li {
     font-size: 16px;
     margin: 5px;
-  }.beyond {
+  }
+  .beyond {
     font-size: 15px;
-  }.sectionTag {
+  }
+  .sectionTag {
     font-size: 35px;
   }
 }
