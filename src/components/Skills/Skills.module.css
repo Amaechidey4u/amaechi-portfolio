@@ -457,12 +457,21 @@
   .workflow {
     height: max-content;
     padding: 3px;
+  }.tech {
+    font-size: 16px;
+    justify-self: start;
+  }.dev {
+    font-size: 18px;
+  }.beyond {
+    font-size: 18px;
+  }.concept {
+    font-size: 16px;
   }
 }
 
 @media (max-width: 320px) {
   .tech {
-    font-size: 20px;
+    font-size: 15px;
   }
   .flow {
     font-size: 14px;
@@ -474,10 +483,10 @@
     justify-self: center;
   }
   .dev {
-    font-size: 15px;
+    font-size: 12px;
   }
-  .conceptContainer li {
-    font-size: 16px;
+  .concept {
+    font-size: 10px;
     margin: 5px;
   }
   .beyond {
@@ -485,5 +494,7 @@
   }
   .sectionTag {
     font-size: 35px;
+  }.skillsHolder {
+    width: 90%;
   }
 }

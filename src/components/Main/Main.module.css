@@ -3,7 +3,10 @@
   padding: 0;
   box-sizing: border-box;
 }
-
+.gradual {
+  border-radius: 30px;
+  background-color: #ffffff1a;
+}
 .setUP {
   background-color: #000;
   border-bottom: 1px solid #ffffff27;
