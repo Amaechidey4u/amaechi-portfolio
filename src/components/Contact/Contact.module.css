@@ -1,4 +1,4 @@
-/* MAIN PAGE */
+
 
 .contactPage {
   width: 100%;
@@ -12,7 +12,7 @@
   font-family: inherit;
 }
 
-/* MAIN WRAPPER */
+
 
 .contactWrapper {
   width: 100%;
@@ -22,7 +22,6 @@
   gap: 23px;
 }
 
-/* PANELS */
 
 .contactInfo,
 .contactFormPanel {
@@ -32,7 +31,7 @@
   padding: 28px 24px;
 }
 
-/* HEADINGS */
+
 
 .eyebrow {
   display: block;
@@ -55,7 +54,7 @@
   letter-spacing: -0.5px;
 }
 
-/* INTRODUCTION */
+
 
 .intro {
   color: #a8a8a8;
@@ -65,7 +64,7 @@
   margin-bottom: 17px;
 }
 
-/* CONTACT LINKS */
+
 
 .contactLinks {
   display: flex;
@@ -92,7 +91,7 @@
   transform: translateX(4px);
 }
 
-/* INDIVIDUAL IMAGE CONTAINERS */
+
 
 .iconWrapper {
   width: 37px;
@@ -113,7 +112,7 @@
   display: block;
 }
 
-/* CONTACT TEXT */
+
 
 .contactText {
   display: flex;
@@ -136,7 +135,7 @@
     color: #ffffff39;
 }
 
-/* FORM */
+
 
 .form {
   display: flex;
@@ -190,15 +189,15 @@
   box-shadow: 0 0 0 2px rgba(77, 204, 128, 0.08);
 }
 
-/* SUBMIT BUTTON */
+
 
 .submitButton {
   width: 100%;
   min-height: 49px;
   border: none;
   border-radius: 30px;
-  background: #4dcc80;
-  color: #050505;
+  background: #000;
+  color: #ffffff58;
   font-size: 15px;
   font-weight: 600;
   cursor: pointer;
@@ -217,7 +216,7 @@
   transform: none;
 }
 
-/* FORM FEEDBACK */
+
 
 .successMessage {
   color: #4dcc80;
@@ -229,7 +228,7 @@
   font-size: 14px;
 }
 
-/* TABLET */
+
 
 @media (max-width: 850px) {
   .contactWrapper {
@@ -241,7 +240,7 @@
   }
 }
 
-/* MOBILE */
+
 
 @media (max-width: 480px) {
   .contactPage {

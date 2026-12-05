@@ -106,6 +106,8 @@ const Main = () => {
             <article>
               <a
                 className={styles.secondArticle}
+                aria-label="Linkedin"
+                title="Linkedin"
                 href="https://www.linkedin.com/in/amaechi-paul-b772bb3a9/"
               >
                 <img
@@ -191,7 +193,6 @@ const Main = () => {
                 </p>
               </article>
             </div>
-            
           </div>
         </section>
 
@@ -224,24 +225,29 @@ const Main = () => {
           <div className={styles.skillsSection}>
             <h1>TECHNOLOGIES I WORK WITH</h1>
             <div className={styles.skillHolder}>
-              <div className={styles.skillsParent} aria-label="HTML"
-                  title="HTML">
+              <div
+                className={styles.skillsParent}
+                aria-label="HTML"
+                title="HTML"
+              >
                 <div>
                   <img src={HTML} alt="html" className={styles.SKILL} />
                   <div className={styles.html}>HTML</div>
                 </div>
               </div>
 
-              <div className={styles.skillsParent} aria-label="CSS"
-                  title="CSS">
+              <div className={styles.skillsParent} aria-label="CSS" title="CSS">
                 <div>
                   <img src={CSS} alt="css" className={styles.SKILL} />
                   <div className={styles.css}>CSS</div>
                 </div>
               </div>
 
-              <div className={styles.skillsParent} aria-label="JAVASCRIPT"
-                  title="JAVASCRIPT">
+              <div
+                className={styles.skillsParent}
+                aria-label="JAVASCRIPT"
+                title="JAVASCRIPT"
+              >
                 <div>
                   <img
                     src={JAVASCRIPT}
@@ -252,24 +258,29 @@ const Main = () => {
                 </div>
               </div>
 
-              <div className={styles.skillsParent} aria-label="GIT"
-                  title="GIT">
+              <div className={styles.skillsParent} aria-label="GIT" title="GIT">
                 <div>
                   <img src={GIT} alt="git" className={styles.SKILL} />
                   <div className={styles.git}>GIT</div>
                 </div>
               </div>
 
-              <div className={styles.skillsParent} aria-label="GITHUB"
-                  title="GITHUB">
+              <div
+                className={styles.skillsParent}
+                aria-label="GITHUB"
+                title="GITHUB"
+              >
                 <div className={styles.githubParent}>
                   <img src={GITHUB} alt="github" className={styles.SKILL} />
                   <div className={styles.github}>GITHUB</div>
                 </div>
               </div>
 
-              <div className={styles.skillsParent} aria-label="REACT"
-                  title="REACT">
+              <div
+                className={styles.skillsParent}
+                aria-label="REACT"
+                title="REACT"
+              >
                 <div>
                   <img src={REACT} alt="react" className={styles.SKILL} />
                   <div className={styles.react}>REACT</div>
