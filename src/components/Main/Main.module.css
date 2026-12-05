@@ -130,6 +130,7 @@
   bottom: -300px;
   margin-right: 50px;
   border-radius: 15px;
+  text-decoration: none;
 }
 .rename {
   font-size: 110px;
