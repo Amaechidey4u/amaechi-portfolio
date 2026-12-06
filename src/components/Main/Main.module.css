@@ -993,8 +993,33 @@
 }
 
 @media (max-width: 393px) {
+  @keyframes float {
+    0% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-100px);
+    }
+
+    100% {
+      transform: translateY(0);
+    }
+  }
+
   .content {
-    font-size: 65px;
+    font-size: 60px;
+    margin-top: 10px;
+    text-align: center;
+    letter-spacing: 6px;
+  }
+  .build {
+    bottom: 400px;
+    animation-iteration-count: infinite;
+  }
+  .build h1 {
+    font-size: 20px;
+    color: #ffffff5b;
   }
   .rename {
     font-size: 65px;
@@ -1015,6 +1040,47 @@
     height: 2px;
     background-color: rgba(170, 153, 170, 0.523);
     position: absolute;
+  }
+  .container {
+    width: 100%;
+    height: 100vw;
+  }
+  .portrait {
+    width: 100%;
+    height: auto;
+  }
+  .bvn {
+    bottom: 10px;
+  }
+  .year {
+    margin: 0;
+    letter-spacing: 3px;
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  }
+  .rename {
+    font-size: 40px;
+    letter-spacing: 5px;
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  }
+  .secondArticle {
+    bottom: 280px;
+    justify-content: space-between;
+  }
+  .btn {
+    letter-spacing: 2px;
+  }
+  .talk {
+    margin-bottom: 5px;
+  }
+  .MyImg {
+    height: 80px;
+  }
+  .front {
+    margin-left: 10px;
+  }
+  .brn {
+    font-size: 13px;
+    width: max-content;
   }
 }
 

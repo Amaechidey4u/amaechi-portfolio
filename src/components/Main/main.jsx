@@ -115,7 +115,7 @@ const Main = () => {
                   src={port}
                   alt="Paul LinkedIn Profile"
                 />
-                <nav>
+                <nav className={styles.front}>
                   <p className={styles.talk}>Let's talk</p>
                   <h3 className={styles.btn}>Amaechi</h3>
                   <p className={styles.brn}>FRONTEND DEVELOPER</p>
@@ -167,7 +167,11 @@ const Main = () => {
               </article>
 
               <article>
-                <img src={grad} alt="" className={`${styles.IMGs} ${styles.gradual}`} />
+                <img
+                  src={grad}
+                  alt=""
+                  className={`${styles.IMGs} ${styles.gradual}`}
+                />
                 <h3 className={styles.tella}>Always Learning</h3>
                 <p className={styles.describe}>
                   I'm constantly improving my skills, and <br />
@@ -415,7 +419,7 @@ const Main = () => {
               <p className={styles.contactP}>
                 Have an idea, opportunity, or project in mind? i'd <br /> love
                 to hear from you, get in touch using the below <br /> channels,
-                and i'll get back asap.
+                and i'll get back as soon as possible.
               </p>
             </div>
             <div className={styles.contactChild}>
