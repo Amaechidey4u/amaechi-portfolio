@@ -1145,17 +1145,31 @@
   .content {
     font-size: 50px;
     margin-left: 8px;
-    margin-top: 75px;
+    margin: 15px;
+    text-align: justify;
+    letter-spacing: 3px;
   }
   .build {
     display: none;
   }
+  .year {
+    margin: 0;
+  }
   .rename {
-    font-size: 55px;
-    margin-bottom: 300px;
+    font-size: 35px;
+    margin-bottom: 410px;
   }
   .secondArticle {
     width: 90%;
+    bottom: 335px;
+    padding: 5px;
+    border-radius: 3px;
+    right: -8px;
+  }.front {
+    margin: 0px;
+  }
+  .brn {
+    font-size: 10px;
   }
   .academy {
     font-size: 20px;
