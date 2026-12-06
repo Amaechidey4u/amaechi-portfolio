@@ -1087,30 +1087,36 @@
 @media (max-width: 360px) {
   .content {
     font-size: 55px;
-    margin-top: 60px;
+    margin-top: 10px;
+    letter-spacing: 6px;
+  }.bvn {
+    bottom: 70px;
   }
   .build {
     display: none;
   }
   .rename {
-    font-size: 55px;
-    margin-bottom: 290px;
+    font-size: 45px;
   }
   .talk {
     margin-bottom: 10px;
+  }.front {
+    margin: 0;
   }
   .secondArticle {
-    gap: 10px;
-    bottom: -135px;
+    gap: 0;
+    bottom: 298px;
   }
   .talk {
     font-size: 16px;
+  }.bvn {
+    bottom: 30px;
   }
   .btn {
     font-size: 16px;
   }
   .brn {
-    font-size: 16px;
+    font-size: 11px;
   }
   .year {
     margin-bottom: 5px;
@@ -1145,7 +1151,7 @@
   .content {
     font-size: 50px;
     margin-left: 8px;
-    margin: 15px;
+    margin-top: 5px;
     text-align: justify;
     letter-spacing: 3px;
   }
