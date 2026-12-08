@@ -11,7 +11,9 @@
   background-color: #000;
   border-bottom: 1px solid #ffffff27;
 }
-
+.nextjs {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
 .closer {
   position: absolute;
 }
@@ -756,7 +758,7 @@
 }
 @media (max-width: 1024px) {
   .content {
-    margin-left: 20px;
+    margin-left: 10px;
     margin-top: 20px;
     font-size: 180px;
     letter-spacing: 4px;
@@ -1089,7 +1091,8 @@
     font-size: 55px;
     margin-top: 10px;
     letter-spacing: 6px;
-  }.bvn {
+  }
+  .bvn {
     bottom: 70px;
   }
   .build {
@@ -1100,7 +1103,8 @@
   }
   .talk {
     margin-bottom: 10px;
-  }.front {
+  }
+  .front {
     margin: 0;
   }
   .secondArticle {
@@ -1109,7 +1113,8 @@
   }
   .talk {
     font-size: 16px;
-  }.bvn {
+  }
+  .bvn {
     bottom: 30px;
   }
   .btn {
@@ -1171,7 +1176,8 @@
     padding: 5px;
     border-radius: 3px;
     right: -8px;
-  }.front {
+  }
+  .front {
     margin: 0px;
   }
   .brn {

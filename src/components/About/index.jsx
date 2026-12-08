@@ -56,7 +56,7 @@ const About = () => {
           </article>
 
           <article>
-            <img src={grad} alt="" className={styles.IMGs} />
+            <img src={grad} alt="" className={`${styles.IMGs} ${styles.gradual}`} />
             <h3 className={styles.tella}>Always Learning</h3>
             <p className={styles.describe}>
               I'm constantly improving my skills, and <br />

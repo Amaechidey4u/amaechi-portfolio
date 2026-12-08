@@ -469,6 +469,16 @@
   }
 }
 
+@media(max-width:360px) {
+  .dev {
+  width: max-content;
+  font-size: 16px;
+  justify-self: center;
+  }
+}li {
+  margin: 0 0 5px;
+}
+
 @media (max-width: 320px) {
   .tech {
     font-size: 15px;

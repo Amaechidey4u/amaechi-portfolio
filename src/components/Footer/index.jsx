@@ -59,7 +59,7 @@ const Footer = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  {social.name} ↗
+                  {social.name} ↗ 
                 </a>
               ))}
               <a href="mailto:paulamaechi.text.me@gmail.com">Email ↗</a>

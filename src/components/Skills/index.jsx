@@ -141,10 +141,10 @@ const Skills = () => {
           <div className={styles.timelineItem}>
             <div className={styles.timelineDot}></div>
 
-            <div className={styles.timelineDate}>2025</div>
+            <div className={styles.timelineDate}>01</div>
 
             <div className={styles.timelineCard}>
-              <span className={styles.timelineNumber}>01</span>
+              <span className={styles.timelineNumber}>I</span>
               <h3 className={styles.milestone}>The Beginning.</h3>
               <p>
                 I discovered web development and started learning the basics and
@@ -157,10 +157,10 @@ const Skills = () => {
           <div className={styles.timelineItem}>
             <div className={styles.timelineDot}></div>
 
-            <div className={styles.timelineDate}>2025</div>
+            <div className={styles.timelineDate}>02</div>
 
             <div className={styles.timelineCard}>
-              <span className={styles.timelineNumber}>02</span>
+              <span className={styles.timelineNumber}>II</span>
               <h3 className={styles.milestone}>HTML & CSS.</h3>
               <p>
                 I learned how to structure web pages and style them into
@@ -173,10 +173,10 @@ const Skills = () => {
           <div className={styles.timelineItem}>
             <div className={styles.timelineDot}></div>
 
-            <div className={styles.timelineDate}>2026</div>
+            <div className={styles.timelineDate}>03</div>
 
             <div className={styles.timelineCard}>
-              <span className={styles.timelineNumber}>03</span>
+              <span className={styles.timelineNumber}>III</span>
               <h3 className={styles.milestone}>JavaScript.</h3>
               <p>
                 I moved into programming fundamentals, learning how to make
@@ -189,10 +189,10 @@ const Skills = () => {
           <div className={styles.timelineItem}>
             <div className={styles.timelineDot}></div>
 
-            <div className={styles.timelineDate}>2026</div>
+            <div className={styles.timelineDate}>04</div>
 
             <div className={styles.timelineCard}>
-              <span className={styles.timelineNumber}>04</span>
+              <span className={styles.timelineNumber}>IV</span>
               <h3 className={styles.milestone}>React.</h3>
               <p>
                 I maneuvered into learning React, exploring components, props,
@@ -209,7 +209,7 @@ const Skills = () => {
             <div className={styles.timelineDate}>NOW</div>
 
             <div className={styles.timelineCard}>
-              <span className={styles.timelineNumber}>05</span>
+              <span className={styles.timelineNumber}>V</span>
               <h3 className={styles.milestone}>Python.</h3>
               <p>
                 I started learning Python to strengthen my development skills,
@@ -224,7 +224,7 @@ const Skills = () => {
             <div className={styles.timelineDate}>What's Next?</div>
 
             <div className={styles.timelineCard}>
-              <span className={styles.timelineNumber}>05</span>
+              <span className={styles.timelineNumber}>VI</span>
               <h3 className={styles.milestone}>Building & Growing.</h3>
               <p>
                 TypeScript, backend development, databases, and deeper software
