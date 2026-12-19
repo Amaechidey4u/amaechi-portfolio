@@ -94,20 +94,30 @@ const Skills = () => {
             <h1>Figma</h1>
             <p>Tool</p>
           </div>
+
+          <div className={styles.workflow}>
+            <h1>Vercel</h1>
+            <p>Tool</p>
+          </div>
+
+          <div className={styles.workflow}>
+            <h1>CloudFare</h1>
+            <p>Tool</p>
+          </div>
         </article>
 
         <article className={styles.conceptContainer}>
           <div>
             <h2 className={styles.dev}>Development Concepts</h2>
-          <ul className={styles.concept}>
-            <li>Responsive Web Design</li>
-            <li>CSS Flexbox & Grid</li>
-            <li>React Components & Props</li>
-            <li>React Hooks</li>
-            <li>React Router</li>
-            <li>API Integration</li>
-            <li>Version Control</li>
-          </ul>
+            <ul className={styles.concept}>
+              <li>Responsive Web Design</li>
+              <li>CSS Flexbox & Grid</li>
+              <li>React Components & Props</li>
+              <li>React Hooks</li>
+              <li>React Router</li>
+              <li>API Integration</li>
+              <li>Version Control</li>
+            </ul>
           </div>
 
           <div>

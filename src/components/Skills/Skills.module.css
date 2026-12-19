@@ -181,6 +181,7 @@
 }
 .workflow {
   height: 5vw;
+  align-content: center;
   color: #ffffff73;
   border-radius: 10px;
   transition: 0.3s ease;
