@@ -1,7 +1,7 @@
 import styles from "./Projects.module.css";
-import PIXORA from "../../assets/PIXORA.png"
-import SHOPSPHERE from "../../assets/SHOPSPHERE.png"
-import CINESCOPE from "../../assets/CINESCOPE.png"
+import PIXORA from "../../assets/PIXORA.png";
+import SHOPSPHERE from "../../assets/SHOPSPHERE.png";
+import CINESCOPE from "../../assets/CINESCOPE.png";
 
 const projects = [
   {
@@ -46,7 +46,6 @@ function Projects() {
   return (
     <section id="projects" className={styles.projects}>
       <div className={styles.projectsContainer}>
-        
         <div className={styles.sectionHeader}>
           <p className={styles.sectionLabel}>SELECTED WORK</p>
 
@@ -60,23 +59,19 @@ function Projects() {
           </p>
         </div>
 
-       
         <div className={styles.projectsGrid}>
           {projects.map((project) => (
             <article key={project.id} className={styles.projectCard}>
-            
               <div className={styles.projectImageWrapper}>
                 <img
                   src={project.image}
                   alt={`${project.title} website preview`}
                   className={styles.projectImage}
-                  loading="lazy"
                 />
 
                 <span className={styles.projectNumber}>{project.number}</span>
               </div>
 
-              
               <div className={styles.projectContent}>
                 <p className={styles.projectCategory}>{project.category}</p>
 
@@ -86,7 +81,6 @@ function Projects() {
                   {project.description}
                 </p>
 
-              
                 <div className={styles.technologies}>
                   {project.technologies.map((technology) => (
                     <span key={technology} className={styles.technology}>
