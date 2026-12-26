@@ -14,6 +14,7 @@ const Header = () => {
     { path: "/about", label: "About" },
     { path: "/skills", label: "Skills" },
     { path: "/contact", label: "Contact" },
+    {path: "/projects", label: "Projects"}
   ];
 
   const closeMenu = () => {

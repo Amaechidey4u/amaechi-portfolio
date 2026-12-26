@@ -1,7 +1,7 @@
 
 const NotFound = () => {
   return (
-    <div>YOU GOT NOTHING HERE</div>
+    <div>YOU GOT NOTHING HERE!!!</div>
   )
 }
 

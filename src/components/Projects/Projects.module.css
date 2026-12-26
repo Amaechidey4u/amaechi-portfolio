@@ -1,0 +1,245 @@
+.projects {
+  width: 100%;
+  padding: 110px 6%;
+  scroll-margin-top: 90px;
+}
+
+.projectsContainer {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+.sectionHeader {
+  max-width: 650px;
+  margin-bottom: 60px;
+}
+
+.sectionLabel {
+  color: #4fc66bcd;
+  font-size: 50px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 14px;
+}
+
+.sectionTitle {
+  color: #fff;
+  font-size: clamp(36px, 5vw, 60px);
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.sectionTitle span {
+  color: #34ffaa68;
+}
+
+.sectionDescription {
+  color: #ffffffc9;
+  font-size: 16px;
+  line-height: 1.8;
+  opacity: 0.7;
+}
+
+.projectsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.projectCard {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(128, 128, 128, 0.25);
+  border-radius: 16px;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.projectCard:hover {
+  transform: translateY(-8px);
+  border: 1px solid #ffffff59;
+  box-shadow: 0 12px 35px rgba(226, 95, 60, 0.1);
+}
+
+.projectImageWrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #242424;
+}
+
+.projectImage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.5s ease;
+}
+
+.projectCard:hover .projectImage {
+  transform: scale(1.08);
+}
+
+.projectNumber {
+  color: #4fc66b;
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #2f4f4f;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.projectContent {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 25px;
+}
+
+.projectCategory {
+  color: #fff;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.projectTitle {
+  color: #ffffff8b;
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.projectDescription {
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.7;
+  opacity: 0.75;
+  margin-bottom: 22px;
+}
+
+.technologies {
+  color: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.technology {
+  padding: 6px 10px;
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 500;
+  background-color: rgba(0, 255, 255, 0.238);
+}
+
+.projectLinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.liveLink,
+.githubLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.liveLink {
+  background-color: #2f4f4f;
+  color: #4fc66b;
+}
+
+.liveLink:hover {
+  background: #e25f3c;
+  color: #fff;
+}
+
+.githubLink {
+  color: #4fc66b;
+  background-color: #2f4f4f;
+}
+
+.githubLink:hover {
+  background: #e25f3c;
+  color: #ffffff;
+}
+
+.liveLink:focus-visible,
+.githubLink:focus-visible {
+  outline: 2px solid #e25f3c;
+  outline-offset: 4px;
+}
+
+@media (max-width: 1000px) {
+  .projectsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .projects {
+    padding: 80px 5%;
+  }
+
+  .sectionHeader {
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .projectsGrid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .projectContent {
+    padding: 22px;
+  }
+
+  .projectTitle {
+    font-size: 23px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .projectCard,
+  .projectImage,
+  .liveLink,
+  .githubLink {
+    transition: none;
+  }
+
+  .projectCard:hover,
+  .projectCard:hover .projectImage {
+    transform: none;
+  }
+}
