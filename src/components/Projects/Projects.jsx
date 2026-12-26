@@ -13,7 +13,7 @@ const projects = [
       "A cinematic movie discovery platform that allows users to explore trending movies, browse genres, search for titles, and manage a personalized watchlist.",
     technologies: ["HTML", "CSS", "JavaScript", "TMDB API"],
     image: CINESCOPE,
-    liveLink: "https://https://cinescopehq.vercel.app",
+    liveLink: "https://cinescopehq.vercel.app",
     githubLink: "https://github.com/Amaechidey4u/CineScope",
   },
   {
